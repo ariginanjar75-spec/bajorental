@@ -352,3 +352,16 @@
 [2026-12-07T04:47:37.917Z] Sitemap.xml berhasil diperbarui dengan 36 URL.
 [2026-12-07T04:47:37.918Z] Memperbarui section Artikel Terbaru di index.html.
 [2026-12-07T04:47:37.919Z] Proses publikasi artikel harian selesai dengan sukses!
+[2026-12-08T08:45:20.812Z] Memulai proses auto-publisher untuk tanggal: 2026-12-08...
+[2026-12-08T08:45:20.817Z] Memperbarui konten artikel dasar di data/articles.json.
+[2026-12-08T08:45:20.817Z] Artikel yang sudah terbit pada 2026-12-08: 0
+[2026-12-08T08:45:20.817Z] Mempersiapkan publikasi 2 artikel baru...
+[2026-12-08T08:45:20.829Z] Menghasilkan artikel dinamis baru: Rental Mobil Labuan Bajo Siap Antar Jemput Bandara Komodo 24 Jam Non-Stop (8 Desember 2026)
+[2026-12-08T08:45:20.829Z] Dipublikasikan: [rental mobil labuan bajo] - Rental Mobil Labuan Bajo Siap Antar Jemput Bandara Komodo 24 Jam Non-Stop (8 Desember 2026)
+[2026-12-08T08:45:20.829Z] Menghasilkan artikel dinamis baru: Eksplorasi Spot Tersembunyi Labuan Bajo Bersama Bajo Trip & Tours: Rute Eksotis Flores Barat (8 Desember 2026)
+[2026-12-08T08:45:20.829Z] Dipublikasikan: [bajo trip & tours] - Eksplorasi Spot Tersembunyi Labuan Bajo Bersama Bajo Trip & Tours: Rute Eksotis Flores Barat (8 Desember 2026)
+[2026-12-08T08:45:20.844Z] Merender 36 file HTML artikel di folder 'artikel/'.
+[2026-12-08T08:45:20.846Z] Merender halaman hub 'artikel/index.html'.
+[2026-12-08T08:45:20.846Z] Sitemap.xml berhasil diperbarui dengan 38 URL.
+[2026-12-08T08:45:20.847Z] Memperbarui section Artikel Terbaru di index.html.
+[2026-12-08T08:45:20.847Z] Proses publikasi artikel harian selesai dengan sukses!
